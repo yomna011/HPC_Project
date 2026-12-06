@@ -1,0 +1,128 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly HPF_GUI, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class HPFGui.Theme: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed
+  Fields:
+    Single Scale : Public, Static
+  Methods:
+    Str(String): PrivateScope, Public, Static, HideBySig
+    S(Int32): PrivateScope, Public, Static, HideBySig
+    Header(): PrivateScope, Public, Static, HideBySig
+    HeaderSub(): PrivateScope, Public, Static, HideBySig
+    Page(): PrivateScope, Public, Static, HideBySig
+    Card(): PrivateScope, Public, Static, HideBySig
+    Border(): PrivateScope, Public, Static, HideBySig
+    ImageBg(): PrivateScope, Public, Static, HideBySig
+    Text(): PrivateScope, Public, Static, HideBySig
+    Muted(): PrivateScope, Public, Static, HideBySig
+    Accent(): PrivateScope, Public, Static, HideBySig
+    AccentDark(): PrivateScope, Public, Static, HideBySig
+    AccentSoft(): PrivateScope, Public, Static, HideBySig
+    Success(): PrivateScope, Public, Static, HideBySig
+    Danger(): PrivateScope, Public, Static, HideBySig
+    Warning(): PrivateScope, Public, Static, HideBySig
+    Regular(Single): PrivateScope, Public, Static, HideBySig
+    Semibold(Single): PrivateScope, Public, Static, HideBySig
+    Bold(Single): PrivateScope, Public, Static, HideBySig
+    Mono(Single): PrivateScope, Public, Static, HideBySig
+    MakeButton(String, Boolean(HasFieldMarshal)): PrivateScope, Public, Static, HideBySig
+    MakeSection(String, Int32, Int32, Int32): PrivateScope, Public, Static, HideBySig
+    MakeLabel(String, Int32, Int32, Int32, Int32): PrivateScope, Public, Static, HideBySig
+    VersionColor(String): PrivateScope, Public, Static, HideBySig
+    MakeCard(String, Control): PrivateScope, Public, Static, HideBySig
+    MakeImageCard(String, Label&, PictureBox&): PrivateScope, Public, Static, HideBySig
+Class HPFGui.RunStep: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.String Version : Public
+    System.String ExePath : Public
+    System.String WorkDir : Public
+    System.String ImagePath : Public
+    Int32 Threads : Public
+    Int32 Procs : Public
+    Int32 K : Public
+  Methods:
+    Workers(): PrivateScope, Public, HideBySig
+    WorkersText(): PrivateScope, Public, HideBySig
+    ImageName(): PrivateScope, Public, HideBySig
+Class HPFGui.RunJob: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    HPFGui.RunMode Mode : Public
+    System.String Root : Public
+    Int32 Repeats : Public
+    System.Collections.Generic.List`1[HPFGui.RunStep] Steps : Public
+Class HPFGui.RunResult: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    HPFGui.RunStep Step : Public
+    Boolean Ok : Public
+    Double TimeMs : Public
+    Double ComputeMs : Public
+    System.Drawing.Bitmap Output : Public
+    System.String OutputPath : Public
+    System.String Log : Public
+    System.String Error : Public
+    Double Speedup : Public
+    Int32 CheckState : Public
+    System.String CheckText : Public
+Class HPFGui.Runner: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    FindRoot(String): PrivateScope, Public, Static, HideBySig
+    FindExe(String, String): PrivateScope, Public, Static, HideBySig
+    MpiExec(): PrivateScope, Public, Static, HideBySig
+    ListImages(String): PrivateScope, Public, Static, HideBySig
+    LoadBitmap(String): PrivateScope, Public, Static, HideBySig
+    CountDiff(Bitmap, Bitmap): PrivateScope, Public, Static, HideBySig
+    ParseMs(String, String): PrivateScope, Public, Static, HideBySig
+    OutputPathFor(String, RunStep): PrivateScope, Public, Static, HideBySig
+    RunOne(RunJob, RunStep): PrivateScope, Public, Static, HideBySig
+Class HPFGui.BarChart: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Control
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Collections.Generic.List`1[System.String] Labels : Public
+    System.Collections.Generic.List`1[System.Double] Values : Public
+    System.Collections.Generic.List`1[System.Drawing.Color] Colors : Public
+    System.Collections.Generic.List`1[System.String] ValueTexts : Public
+  Methods:
+    Add(String, Double, Color, String): PrivateScope, Public, HideBySig
+Class HPFGui.AnalysisData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.String Title : Public
+    System.String Subtitle : Public
+    System.String ChartTitle : Public
+    System.String Summary : Public
+    System.Collections.Generic.List`1[System.Drawing.Bitmap] Images : Public
+    System.Collections.Generic.List`1[System.String] ImageCaptions : Public
+    HPFGui.BarChart Chart : Public
+    System.String[] Columns : Public
+    Int32[] Widths : Public
+    System.Collections.Generic.List`1[System.String[]] Rows : Public
+    System.Collections.Generic.List`1[System.Int32] RowStates : Public
+Class HPFGui.AnalysisForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(HPFGui.AnalysisData): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class HPFGui.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Struct HPFGui.RunMode: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    HPFGui.RunMode Single = 0 : Public, Static, Literal, HasDefault
+    HPFGui.RunMode Kernels = 1 : Public, Static, Literal, HasDefault
+    HPFGui.RunMode Versions = 2 : Public, Static, Literal, HasDefault
+    HPFGui.RunMode Scaling = 3 : Public, Static, Literal, HasDefault
+    HPFGui.RunMode AllImages = 4 : Public, Static, Literal, HasDefault

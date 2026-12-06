@@ -1,0 +1,8 @@
+﻿  HPF_GUI.cpp
+C:\Users\osama\Downloads\hpf-template (4)\hpf-template\HPF_GUI\MainForm.h(340,34): warning C4965: implicit box of integer 0; use nullptr or explicit cast
+  (compiling source file 'HPF_GUI.cpp')
+  
+  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
+  Generating Code...
+  HPF_GUI.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  HPF_GUI.vcxproj -> C:\Users\osama\Downloads\hpf-template (4)\hpf-template\HPF_GUI\bin\Debug\HPF_GUI.exe
