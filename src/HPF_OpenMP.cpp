@@ -1,6 +1,4 @@
 // HPF_OpenMP.cpp  -  Parallel High Pass Filter, OPENMP version (shared memory)
-// Built on the course template (System.Drawing for reading/writing images).
-// Visual Studio: Project > Properties > C/C++ > Language > Open MP Support = Yes
 
 // Output: Data/Output/outputOpenMP_<image name>.png
 #include <iostream>
