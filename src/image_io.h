@@ -1,9 +1,5 @@
 // image_io.h
-// Image reading / writing, taken from the course template (System.Drawing).
-// Only two small changes from the template:
-//   * createImage() takes the output name so each version saves its own file.
-//   * loadImage() wraps the String^ conversion so main() stays plain C++.
-//   * listImages() lists every image in Data/Input (for the "all" mode).
+
 #pragma once
 
 #include <iostream>
@@ -65,16 +61,14 @@ void createImage(int* image, int width, int height, const std::string& name)
 	cout << "result Image Saved: Data/Output/" << name << ".png" << endl;
 }
 
-// Convenience wrapper: std::string path -> int* gray image
+
 int* loadImage(const std::string& path, int* w, int* h)
 {
 	System::String^ imagePath = marshal_as<System::String^>(path);
 	return inputImage(w, h, imagePath);
 }
 
-// Every .png / .jpg / .bmp file in a folder, sorted by name, as full paths.
-// (No cli::array here on purpose: with "using namespace std" the name "array"
-//  would clash with std::array.)
+
 std::vector<std::string> listImages(const std::string& folder)
 {
 	std::vector<std::string> files;
