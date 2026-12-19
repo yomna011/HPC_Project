@@ -1,12 +1,5 @@
 // HPF_Sequential.cpp  -  Parallel High Pass Filter, SEQUENTIAL version
-// Built on the course template (System.Drawing for reading/writing images).
-//
-// Usage:   HPF_Sequential.exe [image | all] [-k kernelSize] [-r repeats]
-// Examples:
-//   HPF_Sequential.exe                 -> Data/Input/test.png
-//   HPF_Sequential.exe camera -k 5     -> Data/Input/camera.png, 5x5 kernel
-//   HPF_Sequential.exe all             -> every image in Data/Input, then a summary table
-// Output: Data/Output/outputSequential_<image name>.png
+
 #include <iostream>
 #include <iomanip>
 #include <ctime>
